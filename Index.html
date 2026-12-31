@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>For Gokulavani ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#67243d;background:linear-gradient(145deg,#ffe4ed,#fff5f8 48%,#ffc6da);overflow-x:hidden}main{position:relative;z-index:1;max-width:620px;margin:auto;padding:32px 18px 40px;text-align:center}.card{background:rgba(255,255,255,.82);border:1px solid #fff;border-radius:26px;padding:26px 20px;box-shadow:0 12px 35px #a72e5920;margin:20px 0}.heart{font-size:58px;animation:beat 1.5s infinite}h1{font-size:clamp(2.4rem,10vw,4.5rem);margin:12px 0;color:#b51650;overflow-wrap:anywhere}h2{color:#a91c4a;font-size:1.6rem}p{font-size:1.1rem;line-height:1.7;margin:12px 0}.tag{letter-spacing:2px;text-transform:uppercase;font:700 .75rem system-ui;color:#9d3a5c}.promise{font-style:italic;color:#9c1947}button{border:0;border-radius:30px;background:#b51e55;color:white;padding:15px 24px;font:600 1rem system-ui;cursor:pointer;box-shadow:0 5px 15px #ad1c4c33}button:focus-visible{outline:3px solid #71223e;outline-offset:4px}#surprise[hidden]{display:none}#surprise{animation:appear .6s ease}footer{font-size:.9rem;color:#923b58}.float{position:fixed;bottom:-40px;pointer-events:none;z-index:0;animation:float 9s linear infinite;opacity:.5}@keyframes float{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}@keyframes beat{50%{transform:scale(1.12)}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}.float{display:none}}
+</style></head><body><div id="hearts" aria-hidden="true"></div><main>
+<div class="heart" aria-hidden="true">❤️</div><div class="tag">A wish from my heart</div><h1>Gokulavani</h1><p>My love, my happiness, my forever.</p>
+<section class="card"><div class="tag">A new year with you ✨</div><h2>Happy New Year 2027, Gokulavani! 🎉❤️</h2>
+<p>May this new year bring you endless happiness, beautiful memories, and all the love your heart deserves.</p>
+<p>As we step into 2027, my greatest wish is to hold your hand, marry you, and begin our forever together. I can't wait to build our own little world, just as we have always dreamed.</p>
+<p class="promise">Happy New Year, my love! Here's to our wedding, our dreams, and a lifetime of love together. 💍✨</p></section>
+<section class="card"><div class="tag">My love letter</div><h2>To my beautiful girlfriend</h2>
+<p>Gokulavani, you are the most beautiful part of my life. Every moment with you is a memory I want to keep forever.</p>
+<p>I promise I will never leave your side. I will stand by you through every happiness, every difficulty, and every season of life.</p>
+<p class="promise">Even if the whole world stops existing, my love for you will never end. You are my forever, beyond time and beyond everything.</p></section>
+<section class="card"><div class="tag">Our dream for 2027</div><h2>Our marriage, our world 💍</h2>
+<p>This year, 2027, we will definitely get married and begin our beautiful life together.</p>
+<p>We will live in our own little world, just like we always dreamed. A home filled with love, laughter, peace, and endless happiness.</p>
+<p>Whatever happens, I will keep choosing you, today, tomorrow, and always.</p></section>
+<button id="reveal" aria-expanded="false" aria-controls="surprise">Open my special promise ❤️</button>
+<section class="card" id="surprise" hidden><h2>My forever promise</h2><p class="promise">In every lifetime, in every universe, I would choose you again. You are my home, my heart, and my forever. I love you endlessly, Gokulavani.</p><div class="heart" aria-hidden="true">💖</div></section>
+<footer><p>Love endlessly, my pondaatti ❤️</p></footer></main>
+<script>
+const btn=document.getElementById('reveal'), box=document.getElementById('surprise');
+btn.addEventListener('click',()=>{box.hidden=!box.hidden;btn.setAttribute('aria-expanded',String(!box.hidden));btn.textContent=box.hidden?'Open my special promise ❤️':'Close my special promise';if(!box.hidden)box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'nearest'});});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const container=document.getElementById('hearts');for(let i=0;i<18;i++){const h=document.createElement('span');h.className='float';h.textContent=['♥','♡','💕'][i%3];h.style.left=(i*37%100)+'%';h.style.fontSize=(14+i%4*5)+'px';h.style.animationDelay=(-i*.6)+'s';h.style.animationDuration=(8+i%5)+'s';container.appendChild(h);}}
+</script></body></html>
